@@ -49,7 +49,7 @@ An analytical workflow examining how agricultural production, climate variabilit
 
 **Limitation:** The food-insecurity indicator is a three-year moving average with eight available observations. The analysis identifies patterns and context; it does not prove that a single factor caused food insecurity.
 
-[Explore the repository](https://github.com/Risper-Nyawira/kenya-food-security-analysis)
+[Explore the repository](https://github.com/Risper-Nyawira/kenya-food-security-analysis) · [View Lanfrica catalogue record](https://lanfrica.com/en/record/github-risper-nyawira-kenya-food-security-analysis)
 
 ### 5. Sichei Soil Health: Land Use, Management Practices and Recorded Erosion
 An exploratory analysis of 160 Sichei-labelled plot records from a soil and land-health dataset. The project documents data checks, land-use and management summaries, a selected data dictionary and interpretation limits.
