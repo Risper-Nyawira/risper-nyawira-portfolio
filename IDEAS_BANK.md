@@ -68,32 +68,6 @@ Map the user journey and define a minimum viable product (MVP) with one priority
 
 ---
 
-## 3. Kabukuru Farm
-
-**Stage:** Farm concept development.
-
-### Concept
-Kabukuru Farm is a proposed integrated regenerative farming model that brings together crop production, trees and agroforestry, livestock, and circular use of farm resources.
-
-### Potential components
-- Diversified crop and tree systems
-- Livestock integrated with crop production where practical
-- Manure management, composting, and soil-fertility improvement
-- Water conservation and efficient use of farm inputs
-- Agroforestry and biodiversity
-- Exploration of carbon-market opportunities only if eligibility, measurement, costs, and commercial feasibility can be demonstrated
-
-### Key assumptions to investigate
-- What land, water, infrastructure, labour, and starting capital are available?
-- Which enterprises suit the local agroecological conditions?
-- How can the farm balance ecological benefits with reliable income?
-- Which activities should be introduced first, and which depend on later investment?
-
-### Next milestone
-Develop a phased farm master plan covering land use, enterprise selection, resource flows, costs, risks, and potential revenue streams.
-
----
-
 ## 4. Regenerative Herbs and Spices Farm — Limuru
 
 **Stage:** Early planning.
