@@ -68,7 +68,7 @@ Map the user journey and define a minimum viable product (MVP) with one priority
 
 ---
 
-## 4. Regenerative Herbs and Spices Farm — Limuru
+## 3. Regenerative Herbs and Spices Farm — Limuru
 
 **Stage:** Early planning.
 
@@ -117,7 +117,6 @@ These ideas share interests in evidence-based decisions, farmer livelihoods, sus
 |---|---|---|
 | RegeneraSense | Concept and pitch deck | Research brief and focused demonstrator |
 | Afya Verified | Integrated platform concept | User/problem definition and MVP scope |
-| Kabukuru Farm | Farm concept | Phased farm master plan |
 | Limuru Herbs and Spices Farm | Early planning | Crop-feasibility assessment |
 
 ## Working principle
